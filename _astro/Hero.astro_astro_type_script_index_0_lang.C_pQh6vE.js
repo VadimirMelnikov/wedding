@@ -1,0 +1,1 @@
+import{t}from"./snowfall.BN23VtcY.js";document.querySelectorAll(`[data-hero]`).forEach(e=>{t(e,{height:844,count:95,fadeStart:500,fadeEnd:810})});
